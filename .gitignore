@@ -1,7 +1,12 @@
-# Archivos temporales
-*.tmp
-*.log
-
-# Sistema operativo
+# OS
 .DS_Store
 Thumbs.db
+
+# Temp
+*.tmp
+~$*
+
+# Security
+*.env
+secrets.txt
+passwords.txt
